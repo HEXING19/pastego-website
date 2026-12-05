@@ -255,9 +255,6 @@ export const App: React.FC = () => {
             <a href={siteConfig.releasesUrl} target="_blank" rel="noopener noreferrer">
               GitHub Releases
             </a>
-            <a href={siteConfig.afdianUrl} target="_blank" rel="noopener noreferrer">
-              爱发电购买 Pro
-            </a>
           </div>
 
           <div className="tabular-nums">© 2026 PasteGo</div>
