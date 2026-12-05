@@ -1,0 +1,76 @@
+/* PasteGo Design System — Obsidian Frost (Frosted Glass) */
+:root {
+  /* 60% Canvas & Frosted Glass */
+  --pg-stage-bg: #090b10;
+  --pg-window-bg: rgba(18, 20, 26, 0.8);
+  --pg-header-bg: rgba(24, 27, 36, 0.64);
+  --pg-footer-bg: rgba(14, 16, 21, 0.72);
+  --pg-backdrop: blur(32px) saturate(165%);
+  --pg-window-border: rgba(255, 255, 255, 0.14);
+  --pg-window-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.13);
+  --pg-window-shadow: 0 30px 76px -18px rgba(0, 0, 0, 0.76),
+    0 0 0 1px rgba(255, 255, 255, 0.04) inset,
+    inset 0 1px 0 rgba(255, 255, 255, 0.13);
+
+  /* 30% Structural Surfaces */
+  --pg-surface: rgba(255, 255, 255, 0.042);
+  --pg-surface-elevated: #1c202b;
+  --pg-surface-modal: rgba(24, 28, 37, 0.94);
+  --pg-surface-popover: rgba(24, 28, 38, 0.88);
+  --pg-surface-hover: rgba(255, 255, 255, 0.065);
+  --pg-surface-input: rgba(10, 12, 18, 0.52);
+  --pg-preview-matte: rgba(11, 13, 18, 0.76);
+  --pg-border-card: rgba(255, 255, 255, 0.095);
+  --pg-divider: rgba(255, 255, 255, 0.075);
+  --pg-toggle-off: rgba(255, 255, 255, 0.15);
+  --pg-keycap-bg: rgba(255, 255, 255, 0.065);
+  --pg-keycap-border: rgba(255, 255, 255, 0.12);
+  --pg-keycap-text: #d5dceb;
+
+  /* Typography */
+  --pg-text-primary: #f1f3f8;
+  --pg-text-secondary: #a8b0c2;
+  --pg-text-muted: #727b8e;
+
+  /* 10% Accent & Selection */
+  --pg-accent: #5b98ff;
+  --pg-accent-solid: #2f6feb;
+  --pg-accent-solid-hover: #3b7bf2;
+  --pg-selection-bg: rgba(69, 133, 255, 0.15);
+  --pg-selection-border: rgba(91, 152, 255, 0.46);
+  --pg-selection-text: #f5f8ff;
+  --pg-selection-meta: #b8cef5;
+
+  /* Semantic Status */
+  --pg-success: #34d399;
+  --pg-success-bg: rgba(52, 211, 153, 0.12);
+  --pg-success-border: rgba(52, 211, 153, 0.28);
+  --pg-warning: #fbbf24;
+  --pg-warning-bg: rgba(251, 191, 36, 0.12);
+  --pg-warning-border: rgba(251, 191, 36, 0.28);
+  --pg-danger: #f87171;
+  --pg-danger-bg: rgba(248, 113, 113, 0.12);
+  --pg-danger-border: rgba(248, 113, 113, 0.3);
+
+  /* Radii */
+  --pg-radius-window: 16px;
+  --pg-radius-card: 12px;
+  --pg-radius-control: 8px;
+  --pg-radius-icon-badge: 7px;
+  --pg-radius-keycap: 6px;
+
+  /* Strict Uniform Row Height & Spacing */
+  --pg-row-height-single: 54px;
+  --pg-row-height-subtitle: 68px;
+  --pg-row-padding-x: 16px;
+  --pg-icon-badge-size: 28px;
+  --pg-icon-label-gap: 12px;
+  --pg-divider-inset-left: 56px;
+  --pg-section-gap: 24px;
+  --pg-section-label-gap: 8px;
+  --pg-control-height-sm: 30px;
+
+  /* Fonts */
+  --pg-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --pg-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}

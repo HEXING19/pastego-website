@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="4" x2="54" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#528BFF"/>
+      <stop offset="100%" stop-color="#2A5BDB"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(26 10) rotate(68) scale(40 52)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="32" y1="21" x2="32" y2="53" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DDE8FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#sheen)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.5"/>
+  <rect x="21" y="11.5" width="22" height="14" rx="5" fill="#FFFFFF" fill-opacity="0.20"/>
+  <rect x="16.5" y="16" width="31" height="20" rx="6.5" fill="#FFFFFF" fill-opacity="0.38"/>
+  <rect x="12.5" y="24" width="39" height="30.5" rx="9" fill="#04154D" fill-opacity="0.24"/>
+  <rect x="12" y="21.5" width="40" height="31" rx="8.5" fill="url(#card)"/>
+  <rect x="12.6" y="22.1" width="38.8" height="29.8" rx="7.9" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2"/>
+  <rect x="19" y="29.5" width="25.5" height="3.8" rx="1.9" fill="#2A5BDB" fill-opacity="0.78"/>
+  <rect x="19" y="36.5" width="14" height="3.8" rx="1.9" fill="#2A5BDB" fill-opacity="0.38"/>
+  <rect x="35.5" y="36.5" width="13" height="13" rx="3.8" fill="#528BFF" fill-opacity="0.14" stroke="#2A5BDB" stroke-opacity="0.18" stroke-width="0.9"/>
+  <path d="M39.6 46.6V39.4H42.4C43.8 39.4 44.65 40.25 44.65 41.45C44.65 42.65 43.8 43.5 42.4 43.5H39.6" stroke="#2A5BDB" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
